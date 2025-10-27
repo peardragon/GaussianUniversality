@@ -49,20 +49,6 @@ Core dependencies:
 - `opt-einsum>=3.3.0` - Optimized tensor operations
 - `scikit-learn>=1.0.0` - Machine learning utilities
 
-## Project Structure
-
-```
-utils/
-├── __init__.py                     # Package initialization
-├── model.py                        # Neural network models (TeacherNet, StudentNet)
-├── orderparams.py                  # Order parameter calculations
-├── sgd_dynamics.py                 # SGD dynamics simulation
-├── gaussian_mixture.py             # Gaussian mixture model utilities
-├── ode_numerical.py                # Numerical ODE solvers
-├── visualization.py                # Plotting utilities
-├── kl_div.py                      # KL divergence calculations
-└── utils_mnist.py                 # MNIST dataset utilities
-```
 
 ## Usage Examples
 
@@ -127,3 +113,4 @@ student_model = run_several(config, "results/sgd_results.npy")
 - **`_4.mnist_dynamics_simulation.ipynb`** - MNIST-based dynamics simulation experiments
 - **`_4.mnist_example_results.ipynb`** - MNIST experiments analyzing SGD-ODE agreement
 - **`_4.mnist_results.ipynb`** - MNIST results analysis with correlation loss effects
+- **`_5.power_law_analysis.ipynb`** - Power law analysis (KS distance, Residuals, Bounded assumptions)
